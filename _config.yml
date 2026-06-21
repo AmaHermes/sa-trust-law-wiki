@@ -1,0 +1,45 @@
+title: "SA Trust Law — A Beneficiary's Field Manual"
+description: "Searchable South African trust law, written for beneficiaries fighting bad trustees. Not legal advice — but enough law to know when you're being lied to."
+url: ""
+baseurl: ""
+
+# Use the Just-the-Docs theme (clean, fast, built-in search)
+remote_theme: just-the-docs/just-the-docs
+
+# Search is built into the theme — index everything
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  tokenizer_separator: /[\s\-/]+/
+  rel_url: true
+  button: false
+
+# Aux nav links (top right)
+aux_links:
+  "GitHub":
+    - "https://github.com/AmaHermes/sa-trust-law-wiki"
+  "Report a bad trustee":
+    - "/playbook/master-complaint/"
+
+# Footer
+footer_content: 'Public domain (statute text) · CC BY-SA 4.0 (commentary). <a href="/disclaimer/">Not legal advice.</a>'
+
+# Color scheme
+color_scheme: dark
+
+# Collections — files in act/, playbook/, cases/ are auto-discovered via parent/nav_order frontmatter.
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude scrape junk from the build
+exclude:
+  - raw/
+  - README.md
+  - LICENSE
+  - .gitignore

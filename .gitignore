@@ -1,0 +1,15 @@
+# Build artefacts
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock
+vendor/
+
+# Raw scrape (kept locally, not deployed)
+raw/*.html
+raw/urls.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
