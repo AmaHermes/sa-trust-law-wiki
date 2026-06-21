@@ -1,7 +1,7 @@
 title: "SA Trust Law — A Beneficiary's Field Manual"
 description: "Searchable South African trust law, written for beneficiaries fighting bad trustees. Not legal advice — but enough law to know when you're being lied to."
-url: ""
-baseurl: ""
+url: "https://amahermes.github.io"
+baseurl: "/sa-trust-law-wiki"
 
 # Pretty URLs: /act/section-9/ instead of /act/section-9.html
 permalink: pretty
