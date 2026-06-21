@@ -9,7 +9,7 @@ nav_order: 5
 
 If the misconduct smells of:
 
-- **Tax evasion / unreported distributions** → report to SARS via the [SARS Tip-Off Hotline](https://www.sars.gov.za/contact-us/anonymously-reporting-tax-crime/).
+- **Tax evasion / unreported distributions** → report to SARS via the [SARS Tip-Off Hotline](https://www.sars.gov.za/contact-us/report-a-tax-crime/).
 - **Money laundering, FICA breaches** → report to the [Financial Intelligence Centre](https://www.fic.gov.za/) (FIC) via their goAML portal.
 - **Unlicensed financial advice / unregistered investment vehicles** → report to the [Financial Sector Conduct Authority (FSCA)](https://www.fsca.co.za/).
 

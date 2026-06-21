@@ -23,7 +23,7 @@ As a beneficiary, you have a right to inspect this file.
 
 Trusts are registered with the Master in the province where the founder lived at the time of registration. The Master offices are listed at:
 
-- [Department of Justice — Master of the High Court contact details](https://www.justice.gov.za/master/m_main.html)
+- [Department of Justice — Master of the High Court contact details](https://www.justice.gov.za/master/)
 
 Common offices for KZN-registered trusts: **Master Pietermaritzburg** (most KZN), **Master Durban** (Durban-area).
 

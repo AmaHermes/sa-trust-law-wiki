@@ -15,7 +15,7 @@ The judgments below are public-domain works of the South African courts. Three f
 
 1. **[SAFLII](https://www.saflii.org/)** — the Southern African Legal Information Institute. Most comprehensive free SA case law archive. Use the on-site search and paste the **citation** (e.g. `[2016] ZASCA 101`) into the search box.
    *Heads-up:* SAFLII is behind Cloudflare bot-protection and sometimes blocks mobile / unusual networks with a 403. If that happens, try a different network, or use one of the alternatives below.
-2. **[Supreme Court of Appeal judgments index](https://www.justice.gov.za/sca/judgments/sca-judgments.html)** — official, hosted by the Department of Justice. Search by year and party name.
+2. **[Supreme Court of Appeal judgments index](https://www.justice.gov.za/sca/)** — official, hosted by the Department of Justice. Search by year and party name.
 3. **[Constitutional Court collection](https://collections.concourt.org.za/)** — official ConCourt archive.
 
 If a citation starts with `ZACC`, it's a Constitutional Court case → ConCourt collection. `ZASCA` → SCA. `ZAGPHC` / `ZAKZDHC` / `ZAWCHC` etc → High Court of the named province.
@@ -81,9 +81,9 @@ Old but cited: trustees jointly and severally liable for breaches even where onl
 |---|---|---|
 | [SAFLII](https://www.saflii.org/za/) | Most reported & unreported SA judgments since 1940s | Cloudflare may 403 mobile/unusual networks — try Wi-Fi |
 | [ConCourt collection](https://collections.concourt.org.za/) | Constitutional Court archive | Always works |
-| [SCA judgments (DOJ)](https://www.justice.gov.za/sca/judgments/sca-judgments.html) | Supreme Court of Appeal | Official source |
+| [SCA judgments (DOJ)](https://www.justice.gov.za/sca/) | Supreme Court of Appeal | Official source |
 | [laws.africa](https://laws.africa) | CC-BY consolidated African legislation | Best for current statute text with amendments folded in |
-| [LegalB](https://legalb.lawlibrary.org.za/) | Indexed SA law, citators | Often used by practising attorneys |
+| [lawlibrary.org.za](https://lawlibrary.org.za/) | Indexed SA judgments, legislation, gazettes (run by laws.africa) | Excellent backup when SAFLII bot-blocks you |
 
 ---
 
