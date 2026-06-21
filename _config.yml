@@ -3,6 +3,9 @@ description: "Searchable South African trust law, written for beneficiaries figh
 url: ""
 baseurl: ""
 
+# Pretty URLs: /act/section-9/ instead of /act/section-9.html
+permalink: pretty
+
 # Use the Just-the-Docs theme (clean, fast, built-in search)
 remote_theme: just-the-docs/just-the-docs
 
